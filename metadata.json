@@ -1,0 +1,6 @@
+{
+  "name": "Queen Studio",
+  "description": "Elegant online fashion boutique offering evening gowns, cocktail dresses, festive couture, tailored daywear, and curated accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
